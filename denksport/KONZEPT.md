@@ -44,7 +44,7 @@ Alles läuft auf dem Gerät nach festen Regeln, ohne KI.
 - **Schwierigkeit je Übung:** Nach 3 richtigen Antworten in Folge wird es eine Stufe schwerer, nach einer falschen eine Stufe leichter. So pendelt es sich bei etwa 80 % Treffern ein. Eine Stufe oder Meldung („Level gesenkt“) wird nie angezeigt. Das dient dem Wohlbefinden; einen Wirkvorteil gegenüber fester Schwierigkeit gibt es nicht (Karbach & Verhaeghen 2014, Psychol Sci).
   - Blick-Tempo: Einblendzeit von 500 ms abwärts bis 50 ms, dazu mehr Störbilder.
   - Muster: von einfachen Reihen (2, 4, 6, …) bis zu zwei Regeln gleichzeitig.
-  - Bilderpaare: 4 → 6 → 8 → 12 → 16 Karten.
+  - Bilderpaare: 4 → 6 → 8 → 12 → 16 Karten. Hier zählt je Spielfeld: höchstens so viele Fehlgriffe wie Paare → schwerer, mehr als dreimal so viele → leichter.
 - **Nach einer Pause von mehr als 4 Tagen** startet jede Übung eine Stufe leichter. Die Pause wird nicht erwähnt.
 - **Schwächen werden nicht gezielt öfter geübt.** Ein Vorteil ist nicht belegt, dafür bräuchte es eine Leistungsauswertung, und es brächte mehr Misserfolge (Skeptiker-Bericht, u. a. NCT02709629).
 - **Deutschland entdecken (Leitner-Prinzip):** 5 Fächer mit Abständen von 1, 2, 4, 8 und 16 **Übungstagen**, nicht Kalendertagen.
@@ -63,7 +63,7 @@ Die Maße stammen aus dem UX-Bericht: WCAG 2.2 AA; Silva/Leitão 2017 (Touch-Zie
 - Knöpfe mindestens 56 px hoch, Hauptknopf 64 px, Antwortkacheln mindestens 88 px, Abstand 16 px.
 - **Eine Aufgabe pro Bildschirm.** Kein Wischen, kein Ziehen, kein Hamburger-Menü.
 - Gesteuert wird nur über Knöpfe mit Beschriftung. „Zurück“ steht immer oben links, „Hilfe“ immer an derselben Stelle (WCAG 3.2.6).
-- **Schutz vor Zitter- und Doppeltipps:** Ein Tipp löst erst beim Loslassen aus (WCAG 2.5.2). Danach 600 ms Sperre (Wert nicht geprüft). Eine gewählte Antwort wird markiert und erst dann gewertet.
+- **Schutz vor Zitter- und Doppeltipps:** Ein Tipp löst erst beim Loslassen aus (WCAG 2.5.2). Danach 500 ms Sperre (Wert nicht geprüft; 600 ms bremste beim Aufdecken der Bilderpaare). Eine gewählte Antwort wird markiert und erst dann gewertet.
 - **Kein sichtbarer Zeitdruck:** keine Countdowns, keine Uhr. Beim Blick-Tempo blitzt das Bild nur kurz auf, die Antwort hat beliebig Zeit.
 - **Vorlesen:** Ein Lautsprecher-Knopf auf jeder Aufgabe nutzt die deutsche Stimme des Geräts (Web Speech API). Auf iOS kann die Stimme einfach klingen.
 - Rückmeldungen nie nur über Farbe, immer mit ✓/✗ und Text. Animationen sind kurz und entfallen, wenn das Gerät „Bewegung reduzieren“ meldet.

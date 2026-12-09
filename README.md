@@ -26,3 +26,14 @@ Prüfen danach: `node tools/check-ampel.mjs`
 ## Lokal testen
 
 `node tools/server.mjs` → http://localhost:5600
+
+## Denksport (Ordner `denksport/`)
+
+Eigene kleine App für Denkübungen (Senioren): Blick-Tempo, Muster und Reihen, Bilderpaare,
+„Deutschland entdecken“ mit Wiederholung in wachsenden Abständen, Rätselecke, Bewegungsfolge.
+Mehrere Personen pro Gerät, kein Login, alle Daten nur im Gerät. Konzept und Quellen: [`denksport/KONZEPT.md`](denksport/KONZEPT.md).
+
+- Lokal testen: `node tools/server.mjs` → http://localhost:5600/denksport/
+- Prüfen: `node tools/check-denksport.mjs` (Regeln, Inhalte, verbotene Wörter)
+- Inhalte ändern: `denksport/js/daten/` (Deutschland-Karten, Rätselfragen, Bewegungen)
+- Nach Änderungen die Version in `denksport/sw.js` erhöhen, damit installierte Apps das Update holen.
