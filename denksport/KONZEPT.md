@@ -20,6 +20,10 @@ Alle Quellen wurden nur über Suchtreffer und Abstracts geprüft, nicht im Vollt
 | **Deutschland entdecken** (Wissen) | Bundesländer, Hauptstädte, Flüsse, Gebirge, Nachbarländer, Städte: erst zeigen, dann nach ein paar Übungstagen wieder abfragen | Verteiltes Abrufen festigt Gelerntes, auch bei Gedächtnisstörungen. Transfer auf den Alltag ist nicht belegt | Cepeda et al. 2006, Psychol Bull; Hopper et al. 2013, AJSLP |
 | **Rätselecke** (freiwillig, außerhalb des Trainings) | Sprichwörter ergänzen, Natur & Garten, Küche, Erdkunde-Quiz | Spaß-Element, nur zur Abwechslung, wird nicht gezählt | Erinnerungsarbeit: kleine positive Effekte, belegt nur bei Demenz (Woods 2018, Cochrane) |
 
+| **Bewegungsfolge** (optional, letzter Schritt der Einheit) | Die App zeigt eine kurze Folge, z. B. „Klatschen – Fuß vor – Arme hoch“. Man macht sie mit, dann aus dem Kopf und bestätigt selbst mit „Gemacht“. Im Sitzen oder am Stuhl stehend | Bewegung wirkt auf die Kognition mindestens so gut wie Bildschirmtraining. Tanzen hilft vor allem bei Gesamtkognition und Planen/Umschalten, kaum beim Gedächtnis. Belegt sind aber 45–60 min Bewegung, nicht 3 Minuten in einer App | Northey et al. 2018, Br J Sports Med (g = 0,29); Wu et al. 2021, Age Ageing (Tanz, 11 RCTs); Exergame-Meta-Analyse PeerJ 2022 (SMD 0,35) |
+
+**Bewegung außerhalb der App:** Der Familienbereich und der Ende-Bildschirm weisen ohne Druck auf Spaziergang, Tanzkurs oder Gymnastikgruppe hin. Dort liegt der größere Hebel.
+
 **Weggelassen:**
 - n-back, Loci-Methode, Namen zu Gesichtern: Sie überfordern und übertragen sich kaum auf anderes.
 - Zeitgeschichte, Schlager und „Preise von damals“: Diese Erinnerung bröckelt bei Lücken zuerst, und sie würden beim Familienbesuch sichtbar.
@@ -29,7 +33,8 @@ Alle Quellen wurden nur über Suchtreffer und Abstracts geprüft, nicht im Vollt
 1. Start: „Guten Morgen, Frau …“ und ein großer Knopf **„Heute üben“**. Es gibt keine Auswahl.
 2. **Drei Übungen** à etwa 5 Minuten, zusammen etwa 15 Minuten. Die App mischt in fester Reihenfolge: Blick-Tempo, dann im Wechsel Muster oder Bilderpaare, zum Schluss Deutschland entdecken.
 3. Zwischen den Übungen ein Ruhebildschirm „Weiter“ / „Für heute genug“.
-4. Ende: „Fertig für heute. Schön, dass Sie da waren.“ Danach optional die Rätselecke.
+4. Optional: Bewegungsfolge (etwa 3 Minuten, im Sitzen möglich).
+5. Ende: „Fertig für heute. Schön, dass Sie da waren.“ Danach optional die Rätselecke.
 - **Ziel:** 3 Übungstage pro Woche, angezeigt als 7 Punkte. Es gibt keine Tagesserie, die reißen kann: Eine gerissene Serie senkt das Weitermachen (Silverman & Barasch 2023, J Consum Res).
 - **Dosis:** Die 15 Minuten an 3–5 Tagen sind ein Kompromiss, keine Studiendosis. Lampit nennt höchstens 3 Einheiten pro Woche; Menschen mit Gedächtnislücken waren dort aber ausgeschlossen.
 - Die **ersten drei Einheiten** heißen „Kennenlernen“. In ihnen stellt sich die Schwierigkeit still ein, ein Ergebnis wird nicht gezeigt.
